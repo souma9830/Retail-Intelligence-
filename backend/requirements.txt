@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+pandas
+pytest
+httpx
+openpyxl
+alembic
