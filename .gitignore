@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test cache
+.pytest_cache/
+
+# VS Code local settings
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+dataset/raw/*
+dataset/processed/*
+
+# Keep dataset folders in Git
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+
+# Logs
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
