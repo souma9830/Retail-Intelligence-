@@ -2,6 +2,8 @@ from fastapi import FastAPI,Depends,HTTPException
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 from db.database import get_db
+from api.v1.endpoints.sales import router as sales_router
+
 app=FastAPI(
     title="Retail Intelligence APP",
     description="Backend API for the Retail App",
@@ -38,3 +40,5 @@ def database_health(db: Session=Depends(get_db)):
             status_code=503,
             details="Database connection failed "
         )
+    
+app.include_router(sales_router,prefix="/api/v1")
